@@ -1,0 +1,5 @@
+{
+  "name": "Echoes of the Void",
+  "description": "A generative AI text-adventure RPG set in a derelict spacecraft. Features dynamic storytelling, visual scene generation, and stat management using Google Gemini.",
+  "requestFramePermissions": []
+}
